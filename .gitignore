@@ -3,6 +3,8 @@
 *.db-*
 *.sqlite*
 *.csv
+# Única excepción: totales por idioma, sin grupos ni cruces de menos de 20
+!/totales_por_idioma.csv
 clave*
 corrida_*
 datos*/
