@@ -67,3 +67,6 @@ Hay que correr `recolectar.py` una vez por cada hora (9:00, 15:00 y 21:00), una 
 ## Créditos
 - Proyecto de referencia: [bluesky, de DylanTombs](https://github.com/DylanTombs/data-science-projects/tree/main/bluesky) (licencia MIT). No se usó su código.
 - Hecho con ayuda de Claude Code.
+
+## Licencia
+[MIT](LICENSE)
