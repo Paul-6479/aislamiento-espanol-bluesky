@@ -1,0 +1,16 @@
+# Datos y clave: nunca se suben (viven en ~/datos-bluesky, fuera del proyecto)
+*.db
+*.db-*
+*.sqlite*
+*.csv
+clave*
+corrida_*
+datos*/
+
+# Archivos de la computadora y del entorno
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env*
+.claude/
